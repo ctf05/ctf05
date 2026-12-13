@@ -52,7 +52,7 @@
       "last_fetched": "2026-12-11T22:44:05.818436+00:00"
     },
     "ctf05/280-ducky": {
-      "etag": "W/\"7db33f1be808bc9a9b17584f342369be77b9c5c29df89d5276483bbb54bedc02\"",
+      "etag": "W/\"abbb9295d9ff9cfa95dc68f28ab468ac325a70eb6a12b73ca045d3c16e1e41fe\"",
       "is_private": false,
       "weeks": {
         "1650758400": {
@@ -1022,12 +1022,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:07.560982+00:00"
+      "last_fetched": "2026-12-13T20:43:41.564028+00:00"
     },
     "ctf05/AmplifyLome": {
-      "etag": "W/\"4b6dbd47c0cdf3b557586f337f549fd3c1f7757e67e504ea90b986b63a8e4e7c\"",
+      "etag": "W/\"982a962206e5ded7406f407702c3f0ffbc5151d617018209244ad590f50ecb7c\"",
       "is_private": true,
       "weeks": {
         "1714867200": {
@@ -1573,12 +1577,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:07.900404+00:00"
+      "last_fetched": "2026-12-13T20:43:41.784801+00:00"
     },
     "ctf05/CSSE375_swap": {
-      "etag": "W/\"975d480c68a1071705e9139b8d404bdbd07c08c738e9fbc3cf72291c30627745\"",
+      "etag": "W/\"b351b1f68ac70af9ed201f992841fc6cb93bbc5de846d46cb3eb49b832db31ce\"",
       "is_private": true,
       "weeks": {
         "1743292800": {
@@ -1936,12 +1944,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:09.181963+00:00"
+      "last_fetched": "2026-12-13T20:43:42.762547+00:00"
     },
     "ctf05/CSSE415-MachineLearning": {
-      "etag": "W/\"57c951ec1be043a36a04568b1a6696a2a6454ddb3a8eacecf6b3053c8673ae93\"",
+      "etag": "W/\"94ebd7cba31e49124128179275e524050c435e6879b03849dfcd2fd33a90d0f1\"",
       "is_private": true,
       "weeks": {
         "1742083200": {
@@ -2307,18 +2319,22 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:09.528933+00:00"
+      "last_fetched": "2026-12-13T20:43:42.972317+00:00"
     },
     "ctf05/ComfyMath": {
-      "etag": "W/\"2784d79882efc29cf54dbf7949112390731562e2e5938a3faad00ac6b70a7f2b\"",
+      "etag": "W/\"8ba049b1054c37525bbe6a004fe96ce4ca4c9fd20d61840142043675804b03de\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:10.953344+00:00"
+      "last_fetched": "2026-12-13T20:43:43.848899+00:00"
     },
     "ctf05/280": {
-      "etag": "W/\"eeadd378164efa12c6708360cb91c8775ac4dc61aef9fdcfcd997f846807982b\"",
+      "etag": "W/\"7cf4f33269fa0617a1a5a9e1852b56c5d1f178ff7fecad72b9f85e1cc657ffbe\"",
       "is_private": true,
       "weeks": {
         "1646524800": {
@@ -3316,12 +3332,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:07.235980+00:00"
+      "last_fetched": "2026-12-13T20:43:41.314815+00:00"
     },
     "ctf05/CSSE-333-Project": {
-      "etag": "W/\"2de896f8973cf970a02d03d05d4d9bb78381439b0024e1e5748437b2edde5600\"",
+      "etag": "W/\"5414d638581c00db6f8ce4438aaa866d4b854d5069019b2acef16ebf210491a7\"",
       "is_private": false,
       "weeks": {
         "1674345600": {
@@ -4135,12 +4155,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:08.224710+00:00"
+      "last_fetched": "2026-12-13T20:43:42.033615+00:00"
     },
     "ctf05/CSSE332": {
-      "etag": "W/\"41f479f6889124c77ae04e237ed67804613f448a694b43bd19fb1d175c07ca0c\"",
+      "etag": "W/\"58239443cfac1c19cdc74c412ed618e9bacc3f1d51d28f7f9298bcbe44cbc316\"",
       "is_private": false,
       "weeks": {
         "1614470400": {
@@ -5350,12 +5374,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:08.542532+00:00"
+      "last_fetched": "2026-12-13T20:43:42.274019+00:00"
     },
     "ctf05/CSSE375-Swap3": {
-      "etag": "W/\"73b60a4262e9e35f85e361d45221fdcdd1f503eec1336afb00ae0aa7238acefd\"",
+      "etag": "W/\"beb6ad5aeb50c10401d404dda8d8ab0a16246f443947b33874ef5f931244fc6c\"",
       "is_private": true,
       "weeks": {
         "1745107200": {
@@ -5701,24 +5729,28 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:08.842402+00:00"
+      "last_fetched": "2026-12-13T20:43:42.529372+00:00"
     },
     "ctf05/CSSE480Exam1": {
       "etag": null,
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:32.129465+00:00"
+      "last_fetched": "2026-12-13T20:43:43.370620+00:00"
     },
     "ctf05/CSSE_375_Project": {
-      "etag": "W/\"147e0af1668c6eafbab753311d33f279af60554acaaa3da9b71adf1824dd3958\"",
+      "etag": "W/\"cb59b51abe2b8ee2a300ffb83f650566f6207b287767e159f1a0d5e0bf6e03d4\"",
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:10.660624+00:00"
+      "last_fetched": "2026-12-13T20:43:43.622005+00:00"
     },
     "ctf05/ComfyUI-AudioDuration": {
-      "etag": "W/\"67b5dbf1c2df058558e8a1cb13d30e09c75ea9bfc02f1e794d39cbe5527cd006\"",
+      "etag": "W/\"adf51adb858c981cd0da4859f8a4d19b0104b2cdf3f57c84c26a18e372fafde1\"",
       "is_private": false,
       "weeks": {
         "1752969600": {
@@ -6012,12 +6044,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:11.296806+00:00"
+      "last_fetched": "2026-12-13T20:43:44.092664+00:00"
     },
     "ctf05/ComfyUI-BS_Kokoro-onnx": {
-      "etag": "W/\"9fd910d7c6d5268f484e7ca61b7a69121ccb4a54950f9eb5c11a899d291867fb\"",
+      "etag": "W/\"db3d71ff425a4cc5e6a9bca6e0e9a04d898e4c45eca6c9ead95ae418b4b7f215\"",
       "is_private": false,
       "weeks": {
         "1737244800": {
@@ -6415,42 +6451,46 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:11.640407+00:00"
+      "last_fetched": "2026-12-13T20:43:44.329796+00:00"
     },
     "ctf05/ComfyUI-FluxTrainer": {
-      "etag": "W/\"8ecb2d4e56507a0df8bc3f02dccf7b924c28c98f94be07e452ce92e6c52bc608\"",
+      "etag": "W/\"ee563ac84b927a86231acd331d7d4ca52b381e4fa7548ee326cc151f734a8448\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:11.987790+00:00"
+      "last_fetched": "2026-12-13T20:43:44.704160+00:00"
     },
     "ctf05/ComfyUI-Frame-Interpolation": {
-      "etag": "W/\"6d415dccc3722c13bc8b422f51444f35c14b8e10e3cdf6ce4f5bb8567da91aed\"",
+      "etag": "W/\"56eebcce2c5089146dbd3edeb9efe669f1471d667067a28227f2a51dec7b2337\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:12.292595+00:00"
+      "last_fetched": "2026-12-13T20:43:44.950672+00:00"
     },
     "ctf05/ComfyUI-HunyuanVideoWrapper": {
-      "etag": "W/\"da81114e9406d0f203f1e4de6c457492737539ef80d6ce6116b04083d0c15173\"",
+      "etag": "W/\"5da9401ac13895a629ea83d50ff28e2994cbf8ee3be1b2c75bfb0d3b59c5eb6d\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:12.585179+00:00"
+      "last_fetched": "2026-12-13T20:43:45.219502+00:00"
     },
     "ctf05/ComfyUI-HunyuanVideoWrapper-GLACIER": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:35.023650+00:00"
+      "last_fetched": "2026-12-13T20:43:45.828820+00:00"
     },
     "ctf05/ComfyUI-KJNodes": {
-      "etag": "W/\"dbc8b9ccaa7cfad8e2f13231e7a612bd65598349a0f5fb516ee46cec4779a230\"",
+      "etag": "W/\"0aabd0fed9356fbe6b4e40d0332cc565ebf8d42ec0c6c3e80c1e4e2f7728d08e\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:13.897170+00:00"
+      "last_fetched": "2026-12-13T20:43:46.094794+00:00"
     },
     "ctf05/ComfyUI-MMAudio": {
-      "etag": "W/\"7653ca7200e5066cbaa9adc39d6f324f3d8b46d06b6c13e7638b42a1be2ca8cb\"",
+      "etag": "W/\"f4b5e46ce584823f579e08ef54e3b35949f07cb99d0c8c5c0d08c60e183ac88a\"",
       "is_private": false,
       "weeks": {
         "1733616000": {
@@ -6872,12 +6912,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:14.190497+00:00"
+      "last_fetched": "2026-12-13T20:43:46.350821+00:00"
     },
     "ctf05/ComfyUI-Mana-Nodes": {
-      "etag": "W/\"5b6e183c5b1dd856edca01f3026c6fd0511cc7e9d49c98b49a019f7990e0c9c0\"",
+      "etag": "W/\"be6b4fa332a396a95f4b4a85f113986e31f4cbbb9d06a74b7714f4153b96084d\"",
       "is_private": false,
       "weeks": {
         "1708214400": {
@@ -7467,12 +7511,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:14.656178+00:00"
+      "last_fetched": "2026-12-13T20:43:46.613424+00:00"
     },
     "ctf05/ComfyUI-ReActor": {
-      "etag": "W/\"bd991d108def866cbb8010c4246d1fa25f989be18aea06ab4e57a12c5b978ebc\"",
+      "etag": "W/\"968d13636982a008784a51cb9ff82f3587bde1fa0c8d35b9372fcb8aa92389ca\"",
       "is_private": false,
       "weeks": {
         "1736640000": {
@@ -7874,12 +7922,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:14.978729+00:00"
+      "last_fetched": "2026-12-13T20:43:46.841085+00:00"
     },
     "ctf05/ComfyUI-TeaCacheHunyuanVideo": {
-      "etag": "W/\"aeef47806fd187a7cd48d2e20efbbfdfd488cb0efd18d664dd3baf0d411f1221\"",
+      "etag": "W/\"ae0d2b056cf902713f87332f93e4152ec0c4dc6fde8e4814dfa915e1d8588fc0\"",
       "is_private": false,
       "weeks": {
         "1736035200": {
@@ -8285,15 +8337,19 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:15.259009+00:00"
+      "last_fetched": "2026-12-13T20:43:47.079951+00:00"
     },
     "ctf05/ComfyUI-Unload-Model": {
-      "etag": "W/\"809817b0853971f87c64893ed6fae2dd6d55698c5250d297f273db059e030464\"",
+      "etag": "W/\"c94809df2ff1756b06ceb480f775547adcfcec96401e2393ea7f010f405be387\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:15.560870+00:00"
+      "last_fetched": "2026-12-13T20:43:47.334179+00:00"
     },
     "ctf05/ComfyUI-VideoHelperSuite": {
       "etag": "W/\"f7db396a4ffbf6c5fba74e8025c43ce34d39675752af1dc96d56a26eb9ca37db\"",
@@ -8302,7 +8358,7 @@
       "last_fetched": "2026-12-11T22:44:07.415267+00:00"
     },
     "ctf05/ComfyUI-WanVideoWrapper": {
-      "etag": "W/\"868ec0627f0322fb6aa26e0dc003b3574499f145f0a71c24340ec2b0cf3fa740\"",
+      "etag": "W/\"5b6b1fbfbc5b4389a7cf35abde7c42a62bce18cbe9fd4ffaf481e13cd9645329\"",
       "is_private": false,
       "weeks": {
         "1740268800": {
@@ -8680,9 +8736,13 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:15.933234+00:00"
+      "last_fetched": "2026-12-13T20:43:47.680344+00:00"
     },
     "ctf05/ComfyUI-basic_data_handling": {
       "etag": "W/\"608465d0027f2b8ca933a965fe9cb72f8fefc812c69a5155bff049969de69b48\"",
@@ -8691,7 +8751,7 @@
       "last_fetched": "2026-12-09T19:48:31.849718+00:00"
     },
     "ctf05/DNSCAT2-Docker": {
-      "etag": "W/\"e720cdefd7445c2bd01f1723bf7be830b872acfb7f7188babd6b9b726c0890fb\"",
+      "etag": "W/\"69d48b88102274bcb9b5ed58ae744a7b8bc75537d6785fc11cb4a7f41d066f31\"",
       "is_private": true,
       "weeks": {
         "1740268800": {
@@ -9069,12 +9129,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:16.228142+00:00"
+      "last_fetched": "2026-12-13T20:43:47.930451+00:00"
     },
     "ctf05/Depth-Anything-AWS-Sagemaker": {
-      "etag": "W/\"b7f98cf32c40519a7343dc8b82e69c5a6613c96a2ba3262ee90b708ebe77c82a\"",
+      "etag": "W/\"3793aa102516bb40c3bb03289209db6c3a85d2a787fcc2b4a62c80319bccf797\"",
       "is_private": false,
       "weeks": {
         "1723939200": {
@@ -9560,18 +9624,22 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:16.544978+00:00"
+      "last_fetched": "2026-12-13T20:43:48.157127+00:00"
     },
     "ctf05/Depth-Anything-V2": {
-      "etag": "W/\"40a92b686f6b2273c5e61537bf17b36c35e441c70c9ce5dc09999aa16063b4cc\"",
+      "etag": "W/\"a81104687c9c623687dc1a5b79af18c0070b13d67b12d329db845f240e0a2484\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:16.849442+00:00"
+      "last_fetched": "2026-12-13T20:43:48.391960+00:00"
     },
     "ctf05/DepthFlow-Lambda-Docker": {
-      "etag": "W/\"45316246d2f0cb34b16245207e33eeba50afdfae345ca0a9f7c9e739d3232144\"",
+      "etag": "W/\"091fbfee94e5d288b88cb8992204ecc986f9a5576df18f490d574d1c1f0e13a3\"",
       "is_private": false,
       "weeks": {
         "1723939200": {
@@ -10057,18 +10125,22 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:17.189072+00:00"
+      "last_fetched": "2026-12-13T20:43:48.629125+00:00"
     },
     "ctf05/FLUX.1-schnell": {
-      "etag": "W/\"8caf07de2088283183b03bb25da0a4d7f39db6c090fde813117e9983b7400acd\"",
+      "etag": "W/\"533f525499f6dc6944839d8e7a38e05644e00246d6a1124180693c46e8424a17\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:17.770828+00:00"
+      "last_fetched": "2026-12-13T20:43:49.103124+00:00"
     },
     "ctf05/GPTyrant": {
-      "etag": "W/\"12e3d874a86cfd674e54d81b5ec3447fe5b54c568a45ea4e9585dec7f0b35896\"",
+      "etag": "W/\"4837bb6412d53f8da8b8acb5c01bbfc3e931ec7175e3e82751b92658c9b45495\"",
       "is_private": false,
       "weeks": {
         "1699747200": {
@@ -10714,12 +10786,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:18.036642+00:00"
+      "last_fetched": "2026-12-13T20:43:49.332068+00:00"
     },
     "ctf05/Inferless": {
-      "etag": "W/\"0e8699f3659a1a549bf3595acb7a75e6040b03425b3db9ddc8323081df306653\"",
+      "etag": "W/\"1cd7c39dcc77d0a7d145cfb38046d7dbc56c0d6f12f713bb17cd8c8954d61b84\"",
       "is_private": true,
       "weeks": {
         "1726963200": {
@@ -11185,12 +11261,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:18.333663+00:00"
+      "last_fetched": "2026-12-13T20:43:49.544783+00:00"
     },
     "ctf05/InpaitingDepth": {
-      "etag": "W/\"5f9612a6fe846adc1394075d123c7bea631880796363f767529bc745a8480f4d\"",
+      "etag": "W/\"8a03eda126cadc34bd9795931d7f2cb215e1083283ed8ba3e7e915735b8d28a0\"",
       "is_private": false,
       "weeks": {
         "1698537600": {
@@ -11844,12 +11924,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:18.629796+00:00"
+      "last_fetched": "2026-12-13T20:43:49.806326+00:00"
     },
     "ctf05/InstagramPostGPTAPI": {
-      "etag": "W/\"08477aa047c2fbbbf9ce02bf1477fc292fb652f2ea9a7c0f2ef4675cf2fa7393\"",
+      "etag": "W/\"3151aa36578196f0788b34902e1e420dbd0e01f507544640922b85ac6922166a\"",
       "is_private": true,
       "weeks": {
         "1700352000": {
@@ -12491,18 +12575,22 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:18.917558+00:00"
+      "last_fetched": "2026-12-13T20:43:50.042266+00:00"
     },
     "ctf05/InstagramReelsRedesigned": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:43.014233+00:00"
+      "last_fetched": "2026-12-13T20:43:50.775962+00:00"
     },
     "ctf05/Interferometer-Submit": {
-      "etag": "W/\"2ee1598bcfe77fae26d8c0037b29734be952a7bfbb89b2368e61eb0f12f6e198\"",
+      "etag": "W/\"d7640a8aa4305c33a595036388c6f577456083163a65d449650afd84cd12d2d2\"",
       "is_private": false,
       "weeks": {
         "1739664000": {
@@ -12884,12 +12972,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:20.023448+00:00"
+      "last_fetched": "2026-12-13T20:43:50.994376+00:00"
     },
     "ctf05/InternTeams": {
-      "etag": "W/\"32985a9bef6443e8e9eaff39f58fccd7789b9575a1262dd96fcaf52c07ada34c\"",
+      "etag": "W/\"da796171e4de4957b884629217be9d36fe9471a1cca614a38e0f2f96e9c32530\"",
       "is_private": true,
       "weeks": {
         "1700956800": {
@@ -13527,12 +13619,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:20.333422+00:00"
+      "last_fetched": "2026-12-13T20:43:51.282891+00:00"
     },
     "ctf05/Iodine-Docker": {
-      "etag": "W/\"a0ac11c0a4583d3bdf3d0ddc3567f56a65636657b6e6eca1dd1678a63c6903b3\"",
+      "etag": "W/\"a424b79ac115c45d7befc304e4b096149c4fb64ddf68e6e35b1582f640f1c8fb\"",
       "is_private": true,
       "weeks": {
         "1740268800": {
@@ -13910,12 +14006,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:20.652255+00:00"
+      "last_fetched": "2026-12-13T20:43:51.527290+00:00"
     },
     "ctf05/LOME-AI": {
-      "etag": "W/\"ec526aa4ca46f2082d9da7b2b3ac28c3a796b521e6aa7fecc14a87c7159524e8\"",
+      "etag": "W/\"fa949162fcd601b41641fc6434f51f8c6dab30ba0d2f0418c87d4d6b4f9ab72c\"",
       "is_private": true,
       "weeks": {
         "1759017600": {
@@ -14169,18 +14269,22 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:20.998186+00:00"
+      "last_fetched": "2026-12-13T20:43:51.760262+00:00"
     },
     "ctf05/LOME-Lambda-Layers-Depthmap": {
-      "etag": "W/\"a7f7dafb7111aea755d7701d0f2c9e92d0f9f01f411a464ef4a2162d91a7a6d2\"",
+      "etag": "W/\"7ece3f4a2425b33dfe674497d245f791ceede0297b57e4b8ea301e5cc6472cab\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:21.336483+00:00"
+      "last_fetched": "2026-12-13T20:43:51.990570+00:00"
     },
     "ctf05/LiquidityPoolOptimizer": {
-      "etag": "W/\"ab13ceee4a4a9b39833b8b1e51e229463ed02a480f08cde294d105074fb1a3a1\"",
+      "etag": "W/\"4d785ebf76bbd4a4c981207469f6d1a0fbcb47649a67e0fde11bac81a323a8cc\"",
       "is_private": false,
       "weeks": {
         "1650153600": {
@@ -15154,12 +15258,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:21.647938+00:00"
+      "last_fetched": "2026-12-13T20:43:52.208162+00:00"
     },
     "ctf05/LomeAWS": {
-      "etag": "W/\"f9b8f1f81bc25c621b3ee327d6fb735332a325b13a4f5c0522b7649326512ad1\"",
+      "etag": "W/\"d61eec1f6c3589f40985d20bbcf1af21f765b30dabf7053befa77ae0ac6a8bb7\"",
       "is_private": true,
       "weeks": {
         "1714867200": {
@@ -15705,12 +15813,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:21.982129+00:00"
+      "last_fetched": "2026-12-13T20:43:52.475514+00:00"
     },
     "ctf05/LomeAWSAmplify": {
-      "etag": "W/\"eca30326b28913d772dcbdeb28356cdb0d1d418791078582f2baaf555023c97b\"",
+      "etag": "W/\"109aec9d072a22f075f4418871f925938a90b5d723129780b227028caaa8337d\"",
       "is_private": true,
       "weeks": {
         "1713657600": {
@@ -16264,12 +16376,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:22.252809+00:00"
+      "last_fetched": "2026-12-13T20:43:52.725829+00:00"
     },
     "ctf05/NNFactory": {
-      "etag": "W/\"9de0a8fdff59d76922a737631a7e3566e203f0546aead52f8af59f41fca47b8a\"",
+      "etag": "W/\"82c19cd90a49b93bdf14b123a6d5217697412937dafb668fc38ca8a0ec4f978b\"",
       "is_private": false,
       "weeks": {
         "1738454400": {
@@ -16659,12 +16775,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:22.552513+00:00"
+      "last_fetched": "2026-12-13T20:43:52.975311+00:00"
     },
     "ctf05/NudeNetSageMaker": {
-      "etag": "W/\"df1f32650910905ab6015e2ab45a6bae9b0d3295002a13e8edfc6b8ddc9b0d7e\"",
+      "etag": "W/\"a139d6ad1326bcfe84115fb435450801360a9d633363947d720c544f9877d33c\"",
       "is_private": true,
       "weeks": {
         "1738454400": {
@@ -17054,12 +17174,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:22.846757+00:00"
+      "last_fetched": "2026-12-13T20:43:53.219060+00:00"
     },
     "ctf05/OS-Project": {
-      "etag": "W/\"1de3f3c02a832a102cb3d64313c7301da16502a9dfd1470732a9333e0a8fff56\"",
+      "etag": "W/\"8fed00353d0b97780111d722661901c38ece9d5fa2cfbeb7dfc77f0579606750\"",
       "is_private": true,
       "weeks": {
         "1683417600": {
@@ -17813,18 +17937,22 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:23.160998+00:00"
+      "last_fetched": "2026-12-13T20:43:53.464904+00:00"
     },
     "ctf05/OS-Repo-2": {
       "etag": null,
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:47.723433+00:00"
+      "last_fetched": "2026-12-13T20:43:53.870153+00:00"
     },
     "ctf05/Petalbyte": {
-      "etag": "W/\"2d7bff821e05f46d2c18f33e60ebb41306af086441b1d0b5bb126f721a47e271\"",
+      "etag": "W/\"21f4b9a262b6e9d6e80a11b892800214e38edaf5233cd40d2dca166911f7b0c6\"",
       "is_private": false,
       "weeks": {
         "1749945600": {
@@ -18138,12 +18266,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:24.072186+00:00"
+      "last_fetched": "2026-12-13T20:43:54.127016+00:00"
     },
     "ctf05/Portfolio-Cultivator": {
-      "etag": "W/\"c6d0c64f069a836e14de322333b0ecf3fd0da6371391b4fa26d7be1fb78931af\"",
+      "etag": "W/\"1a302e2410ff22b9400fae876556c3e497cbb54784a171146a29a3ce5837e060\"",
       "is_private": true,
       "weeks": {
         "1758412800": {
@@ -18401,12 +18533,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:24.414721+00:00"
+      "last_fetched": "2026-12-13T20:43:54.353836+00:00"
     },
     "ctf05/Rachel_ph": {
-      "etag": "W/\"e98e364031349be65d86c803ad6b1d722a901944cb27b6596754b3ad6e0b150f\"",
+      "etag": "W/\"757e9bd5eb64752fa697fb0c222a0797becd88cbe2a4f7fd5e5a9ec17c363ee3\"",
       "is_private": true,
       "weeks": {
         "1651363200": {
@@ -19372,18 +19508,22 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:24.775703+00:00"
+      "last_fetched": "2026-12-13T20:43:54.622204+00:00"
     },
     "ctf05/ResumeRushFirebase": {
       "etag": null,
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:49.281011+00:00"
+      "last_fetched": "2026-12-13T20:43:55.015671+00:00"
     },
     "ctf05/ResumeRushGodot": {
-      "etag": "W/\"012330d7d38c3d5f14c5938d49ad6c3d94831c10d35e4a8785963aec7abbd2fd\"",
+      "etag": "W/\"c35bcacd399793eca5fdbfc50fa06096f48ee93bfcec8069ecca80ad0deceab1\"",
       "is_private": true,
       "weeks": {
         "1720915200": {
@@ -19889,12 +20029,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:25.737949+00:00"
+      "last_fetched": "2026-12-13T20:43:55.266550+00:00"
     },
     "ctf05/RunpodBark": {
-      "etag": "W/\"4e4eba0b805951de07e7145f647933ec7bdc92aa3ce8ca763ed7659f5ba2e156\"",
+      "etag": "W/\"8546c76f970d700d141540ce142c2ca42d2fc570fd1a8ba10ec3a4f461be3ab9\"",
       "is_private": true,
       "weeks": {
         "1733616000": {
@@ -20316,12 +20460,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:26.042339+00:00"
+      "last_fetched": "2026-12-13T20:43:55.501633+00:00"
     },
     "ctf05/RunpodFlux": {
-      "etag": "W/\"e89f44b052b0c2c604b80343837591d7b7b885e1b72fd8ae625a50151767b34c\"",
+      "etag": "W/\"c6d8fa48be237f900f4ec565c9f1c8e2b73e3546fb90c6072933792caa6150a7\"",
       "is_private": true,
       "weeks": {
         "1743292800": {
@@ -20679,12 +20827,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:26.327506+00:00"
+      "last_fetched": "2026-12-13T20:43:55.735640+00:00"
     },
     "ctf05/RunpodHunyuanVideo": {
-      "etag": "W/\"145b7dbffe432a8dc25ca0f4a97fa075d49e8703e8fbbaba7a0d5fde4b6c3de6\"",
+      "etag": "W/\"6b96a035b568badf6a25907306888d5b80219ee36a4f0a63ef5923c3814c0d8e\"",
       "is_private": true,
       "weeks": {
         "1733011200": {
@@ -21110,12 +21262,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:26.635727+00:00"
+      "last_fetched": "2026-12-13T20:43:55.972793+00:00"
     },
     "ctf05/RunpodKokoro": {
-      "etag": "W/\"a5a9b1060d1cdfe9deccc63e67d1b3bed942eeb4e45b62179bb68afc8aba3b4c\"",
+      "etag": "W/\"2be67b7286ac0532765b31f3f926e87b60ce2b3c1f9a022c1216210e282663d5\"",
       "is_private": true,
       "weeks": {
         "1737849600": {
@@ -21509,24 +21665,28 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:26.917744+00:00"
+      "last_fetched": "2026-12-13T20:43:56.199086+00:00"
     },
     "ctf05/RunpodLTX-Video": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:51.793645+00:00"
+      "last_fetched": "2026-12-13T20:43:56.735576+00:00"
     },
     "ctf05/RunpodMochi": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:52.654343+00:00"
+      "last_fetched": "2026-12-13T20:43:57.337509+00:00"
     },
     "ctf05/RunpodMotionForge": {
-      "etag": "W/\"d95d1bf50c1bbae5e46c930d47cd6d46040118beb584272a8e9ddfea4c7b97ef\"",
+      "etag": "W/\"bd2be6b5034c3cacc28c86e8b43b2e04193df1a21ace3be907492a657c50b07e\"",
       "is_private": true,
       "weeks": {
         "1729382400": {
@@ -21976,12 +22136,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:28.969328+00:00"
+      "last_fetched": "2026-12-13T20:43:57.573262+00:00"
     },
     "ctf05/RunpodOrigami": {
-      "etag": "W/\"7913789d69277ceeade19c20772cea8e33f0a8b9df41df796acb0a99b7f10a15\"",
+      "etag": "W/\"7c74883f6278170e12c8778a695941615a629aaa5031c01ed65e2b6083ec7746\"",
       "is_private": true,
       "weeks": {
         "1729987200": {
@@ -22427,24 +22591,28 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:29.273342+00:00"
+      "last_fetched": "2026-12-13T20:43:57.798655+00:00"
     },
     "ctf05/RunpodRealESRGAN": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:54.033773+00:00"
+      "last_fetched": "2026-12-13T20:43:58.482272+00:00"
     },
     "ctf05/RunpodRiffusion": {
-      "etag": "W/\"4fd44b83c6a5219743a05a80295f88e52ce13ae6902b892da052959bf40f37b8\"",
+      "etag": "W/\"38569b00c417ef7e602ac1c107261949e4f50586962dcb85d5623ebe5fd14aec\"",
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:30.335351+00:00"
+      "last_fetched": "2026-12-13T20:43:58.724491+00:00"
     },
     "ctf05/RunpodSuzhou": {
-      "etag": "W/\"461d5fa3866b76e974fd1bfa3e275fba21bd8e39a480ec305709d51dc185a858\"",
+      "etag": "W/\"a79b3be9834bd69155c48f5da715406935606bc65e77ff6171b34323de88147d\"",
       "is_private": true,
       "weeks": {
         "1752969600": {
@@ -22738,12 +22906,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:30.627173+00:00"
+      "last_fetched": "2026-12-13T20:43:58.991188+00:00"
     },
     "ctf05/RunpodWatermarking": {
-      "etag": "W/\"35fcbad114225ff51e74fe8aea5e9ed2af10c1d0990bac55538d9596d66017f5\"",
+      "etag": "W/\"aa5bb97c39742e3b6721d0b6570c0f8e4de0dcc9deb23ad3794cba797dd9b592\"",
       "is_private": true,
       "weeks": {
         "1729987200": {
@@ -23189,9 +23361,13 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:30.968614+00:00"
+      "last_fetched": "2026-12-13T20:43:59.236909+00:00"
     },
     "ctf05/SageAttention": {
       "etag": "W/\"de9fb9ee64a3d59b9ce002f77814e8f2cfa5ec5989b0e52065d56131510fda1f\"",
@@ -23661,7 +23837,7 @@
       "last_fetched": "2026-12-09T19:48:32.169654+00:00"
     },
     "ctf05/SlitherAI": {
-      "etag": "W/\"13373cc81423521c8ecc9251f6edb802bed3383d56d853c1a3e66f300a220833\"",
+      "etag": "W/\"a801a8db45c4dc1d028af801f05d5feab06eb5b6c17f2b39d787f5ebde613db8\"",
       "is_private": true,
       "weeks": {
         "1760832000": {
@@ -23903,12 +24079,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:31.293707+00:00"
+      "last_fetched": "2026-12-13T20:43:59.481813+00:00"
     },
     "ctf05/anime-girl": {
-      "etag": "W/\"91f547e33e48d33c632dccd90bec2aae8a6943b1f6b11012a80a02ede6373e86\"",
+      "etag": "W/\"5e6fb7453a7365b6006da5cef03b155aea6b0de0b1d3dd8a6f09389cb3661ee8\"",
       "is_private": true,
       "weeks": {
         "1650153600": {
@@ -24882,9 +25062,13 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:31.588574+00:00"
+      "last_fetched": "2026-12-13T20:43:59.726282+00:00"
     },
     "ctf05/audio-separation-nodes-comfyui": {
       "etag": "W/\"79dbe79732cb48eb8da7cc8ed9a857656b50e2415d4950435868e9e6ec2a5114\"",
@@ -24893,13 +25077,13 @@
       "last_fetched": "2026-12-09T19:48:32.518975+00:00"
     },
     "ctf05/comfyui_segment_anything": {
-      "etag": "W/\"d11546c199ad8f11d7b3d18b643549c812ae2bbcd12196a3bd4c381881558a46\"",
+      "etag": "W/\"e2b68490a3a6613b5fd302a123a0b7d52ad592879a9eb5ce21e6bc0d73c484c9\"",
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:31.921187+00:00"
+      "last_fetched": "2026-12-13T20:43:59.979924+00:00"
     },
     "ctf05/ctf05": {
-      "etag": "W/\"dd6eaec368fec27d48e3682a8efc4c94a98594946f5fdf70051e7f7889c9004e\"",
+      "etag": "W/\"4e6401045b2ecad10dd8750c22f0bf02e7d4f49f37393d168ff5df1b969359b7\"",
       "is_private": false,
       "weeks": {
         "1735430400": {
@@ -25309,12 +25493,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-12T21:24:16.806062+00:00"
+      "last_fetched": "2026-12-13T20:44:00.223039+00:00"
     },
     "ctf05/desktop-tutorial": {
-      "etag": "W/\"fabf574a7e5ffd57e28cbad28e2463b3611750ebc707c1d583125346fe9e6516\"",
+      "etag": "W/\"3f97ab471ed643bfceca10b74433b96cbc825393621844ff862af3bebdc0e959\"",
       "is_private": true,
       "weeks": {
         "1643500800": {
@@ -26332,15 +26520,19 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:32.559630+00:00"
+      "last_fetched": "2026-12-13T20:44:00.445586+00:00"
     },
     "ctf05/diamondwindowsllc": {
-      "etag": "W/\"b4f18bee504633882d592c09c423260be8f024d1048c8bb5d98d33c379c85c9e\"",
+      "etag": "W/\"2d21de148fd9ddc4d7160c3bb684949bbe6ad0866a9d32bb8fa0c06b5b0ecf3b\"",
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-06T15:00:32.854787+00:00"
+      "last_fetched": "2026-12-13T20:44:00.681218+00:00"
     },
     "ctf05/dotfiles": {
       "etag": "W/\"7fd1d6f704cf26f4305c82fd7f11a91850630a2d28fdb786b9a8411410c0b77a\"",
@@ -26529,13 +26721,13 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:24:00.359255+00:00"
+      "last_fetched": "2026-12-13T20:43:25.793668+00:00"
     },
     "ctf05/flux1-schnell-huggingface_4f4d0f6de51a4b0e80e5f39c893b0580": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:24:01.104682+00:00"
+      "last_fetched": "2026-12-13T20:43:26.350912+00:00"
     },
     "ctf05/github-readme-stats": {
       "etag": "W/\"c60d4ab59af6cb0255c3e15b0a773f2f514ffd1e65764919e7f3a533906bae5c\"",
@@ -26946,13 +27138,13 @@
       "etag": null,
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:24:04.172483+00:00"
+      "last_fetched": "2026-12-13T20:43:28.982300+00:00"
     },
     "ctf05/schnell_302034b509934450aa6fcff93a3fbdb6": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:24:04.876654+00:00"
+      "last_fetched": "2026-12-13T20:43:29.554807+00:00"
     },
     "ctf05/was-node-suite-comfyui": {
       "etag": "W/\"0f6715d0bf9b2c1535e618c81fc87af2a81de67e1304dc70b4385673a02aba64\"",
@@ -27683,7 +27875,7 @@
       "last_fetched": "2026-12-09T19:48:38.611445+00:00"
     },
     "ctf05/E2EChat": {
-      "etag": "W/\"ace497b1f7c95817d78095144c3d648489a3e26607b7f4251132a7ce6f7c54c0\"",
+      "etag": "W/\"8df6cde33dd94c30bdd2419172de4cf6ad05e53f97b5cec60d67f8915a62ba53\"",
       "is_private": false,
       "weeks": {
         "1774742400": {
@@ -27833,12 +28025,16 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:17.459917+00:00"
+      "last_fetched": "2026-12-13T20:43:48.863763+00:00"
     },
     "LOME-AI/ScriptBench": {
-      "etag": "W/\"66a07e99ca234e36eaad9628453ebef9e58b619805e97eee538aed369ee8da2f\"",
+      "etag": "W/\"373b9a36cb92fb91cf2a9f5d1bb42c9cdbcba601ad8149eb2590c439fe08741c\"",
       "is_private": false,
       "weeks": {
         "1777766400": {
@@ -27968,9 +28164,13 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:06.894441+00:00"
+      "last_fetched": "2026-12-13T20:43:41.040563+00:00"
     },
     "ctf05/offerfactory": {
       "etag": "W/\"503a9ed03722dde4dd26072570cf39910010c533315a7dfee85376e93f3c9a0e\"",
@@ -28337,10 +28537,10 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:56.177346+00:00"
+      "last_fetched": "2026-12-13T20:43:21.709868+00:00"
     },
     "ctf05/moving": {
-      "etag": "W/\"152ddfb7d5d027931c7facfa1f19b8ebe1f5e4732382f08b72108ab584f62d80\"",
+      "etag": "W/\"7e5653e9eef4e1b5841e6a0676049d896094e49729c8d06c5d572e1ae8654c09\"",
       "is_private": true,
       "weeks": {
         "1787443200": {
@@ -28406,15 +28606,19 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:33.492569+00:00"
+      "last_fetched": "2026-12-13T20:44:00.922614+00:00"
     },
     "LOME-AI/Kaggriculture": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:26.048732+00:00"
+      "last_fetched": "2026-12-13T20:42:51.180455+00:00"
     },
     "LOME-AI/HushBox-staging": {
       "etag": "W/\"875efbb4ba7f1228989b88b774c5094365fa31471fa839feb9fa9343ee6d3f1f\"",
@@ -28471,19 +28675,19 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:46.106730+00:00"
+      "last_fetched": "2026-12-13T20:43:11.898994+00:00"
     },
     "ctf05/Wedding-Venue": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:57.232759+00:00"
+      "last_fetched": "2026-12-13T20:43:22.653950+00:00"
     },
     "LOME-AI/HushBox-Provision": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:24.254593+00:00"
+      "last_fetched": "2026-12-13T20:42:49.220355+00:00"
     },
     "LOME-AI/HushBox-Staging": {
       "etag": null,
@@ -28710,7 +28914,7 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:28.807821+00:00"
+      "last_fetched": "2026-12-13T20:42:53.565047+00:00"
     },
     "LOME-AI/HushBox-Backup": {
       "etag": "W/\"59789a27d4c4f67e35e3e82de6157423806e17726e4be36e8532532d24fe2358\"",
@@ -28764,7 +28968,7 @@
       "last_fetched": "2026-12-11T22:44:06.231589+00:00"
     },
     "LOME-AI/HushBox-records": {
-      "etag": "W/\"14aef55ef51191176347d764f9e3a065e7e71d293b37ae07a72e05954a330c0f\"",
+      "etag": "W/\"e79c68843f968136b9cdd76ec5611dac07da1617dfc7447569c2f2aca9f53669\"",
       "is_private": true,
       "weeks": {
         "1790467200": {
@@ -28810,15 +29014,19 @@
         "1796515200": {
           "a": 0,
           "d": 0
+        },
+        "1797120000": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-06T15:00:06.588406+00:00"
+      "last_fetched": "2026-12-13T20:43:40.814594+00:00"
     },
     "ctf05/TradingAgents": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:56.712849+00:00"
+      "last_fetched": "2026-12-13T20:43:22.215984+00:00"
     },
     "LOME-AI/HushBox-context": {
       "etag": "W/\"f5fa50577ab1fd985fcc0ca4aa640bf0dcd11178ebe15d7cf56033e834a668df\"",
@@ -28859,13 +29067,13 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:26.639689+00:00"
+      "last_fetched": "2026-12-13T20:42:51.669313+00:00"
     },
     "LOME-AI/checkboxed": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-12T21:23:27.921482+00:00"
+      "last_fetched": "2026-12-13T20:42:52.811070+00:00"
     },
     "LOME-AI/checkboxed-staging": {
       "etag": "W/\"ef9f2d9643a13524ebe9ef97da6a5b74dd528174b2949ad8ee2364bbe13ac12a\"",
@@ -28879,5 +29087,5 @@
       "last_fetched": "2026-12-10T21:45:16.304071+00:00"
     }
   },
-  "last_updated": "2026-12-12T21:24:16.809856+00:00"
+  "last_updated": "2026-12-13T20:44:00.928609+00:00"
 }
