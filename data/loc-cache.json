@@ -5813,7 +5813,7 @@
       "etag": null,
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:41.806333+00:00"
+      "last_fetched": "2026-12-29T14:21:00.728220+00:00"
     },
     "ctf05/CSSE_375_Project": {
       "etag": "W/\"2cd138f6372d5e5b1ff53d75fe785a51305e9109a384ea1648e47890625b5d6f\"",
@@ -6569,7 +6569,7 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:45.961427+00:00"
+      "last_fetched": "2026-12-29T14:21:03.904945+00:00"
     },
     "ctf05/ComfyUI-KJNodes": {
       "etag": "W/\"7f81c8c3dbe1310c525b5c0301c1090d9e76b7078293b48574076f153a60b910\"",
@@ -12771,7 +12771,7 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:54.399707+00:00"
+      "last_fetched": "2026-12-29T14:21:11.936948+00:00"
     },
     "ctf05/Interferometer-Submit": {
       "etag": "W/\"6872c4b845ecd6773b42b58a81c3b2b8fe87747fbad94de690864d1592eb93ec\"",
@@ -18213,7 +18213,7 @@
       "etag": null,
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:19:00.025596+00:00"
+      "last_fetched": "2026-12-29T14:21:16.725303+00:00"
     },
     "ctf05/Petalbyte": {
       "etag": "W/\"3b2670d1456d0cec59d53f9bb911e64198fc45e9d0996d62d2c1b7b4b2e80534\"",
@@ -19808,7 +19808,7 @@
       "etag": null,
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:19:02.152911+00:00"
+      "last_fetched": "2026-12-29T14:21:18.435214+00:00"
     },
     "ctf05/ResumeRushGodot": {
       "etag": "W/\"08c7441a61f61bfeaab9f02859aa31806c27093195c7aeaaceae80e6a2e51bb9\"",
@@ -22005,13 +22005,13 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:19:05.351271+00:00"
+      "last_fetched": "2026-12-29T14:21:21.576744+00:00"
     },
     "ctf05/RunpodMochi": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:19:06.449903+00:00"
+      "last_fetched": "2026-12-29T14:21:22.675163+00:00"
     },
     "ctf05/RunpodMotionForge": {
       "etag": "W/\"38fd29d88e305805e21d88598be1af1fb0f9d0c1fc54ef999a370843579408f8\"",
@@ -22947,7 +22947,7 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:19:08.404712+00:00"
+      "last_fetched": "2026-12-29T14:21:24.481958+00:00"
     },
     "ctf05/RunpodRiffusion": {
       "etag": "W/\"06e328b6224c121aeb4ad66d94254eab1d50881f9a54e12fef025f81f12d5eed\"",
@@ -25467,7 +25467,7 @@
       "last_fetched": "2026-12-28T15:19:11.102411+00:00"
     },
     "ctf05/ctf05": {
-      "etag": "W/\"9179c319ef6b0d514af9aa8890788ea28316a2358d8bd344808f85bd49efad3c\"",
+      "etag": "W/\"18c9506a580bfef455a4a3b41e1b36bf0fac62183923ddcc98cb823ef7b1e929\"",
       "is_private": false,
       "weeks": {
         "1735430400": {
@@ -25891,7 +25891,7 @@
           "d": 0
         }
       },
-      "last_fetched": "2026-12-28T15:19:11.631146+00:00"
+      "last_fetched": "2026-12-29T14:21:51.710154+00:00"
     },
     "ctf05/desktop-tutorial": {
       "etag": "W/\"ed9bf2239299d1c95d08b5417b7a5e1e82e58b5bc9af3fc141f18695e29a4bfa\"",
@@ -26935,7 +26935,7 @@
       "last_fetched": "2026-12-28T15:19:12.491563+00:00"
     },
     "ctf05/dotfiles": {
-      "etag": "W/\"daf7f3c2028673609819ecc87426e919e55cfbc14fdbdd4af55d3f53b1374de1\"",
+      "etag": "W/\"94ae04b8217066d2c351530f1e18294ef8a99f0efdd265334512bb79368a8379\"",
       "is_private": true,
       "weeks": {
         "1770508800": {
@@ -27121,21 +27121,25 @@
         "1797724800": {
           "a": 0,
           "d": 0
+        },
+        "1798329600": {
+          "a": 0,
+          "d": 0
         }
       },
-      "last_fetched": "2026-12-22T13:18:19.312226+00:00"
+      "last_fetched": "2026-12-29T14:21:52.098122+00:00"
     },
     "ctf05/flux-schnell-huggingface_e7e5ce8a3bf141bab915f8352a96e16c": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:18.905568+00:00"
+      "last_fetched": "2026-12-29T14:21:33.033432+00:00"
     },
     "ctf05/flux1-schnell-huggingface_4f4d0f6de51a4b0e80e5f39c893b0580": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:19.910137+00:00"
+      "last_fetched": "2026-12-29T14:21:33.987619+00:00"
     },
     "ctf05/github-readme-stats": {
       "etag": "W/\"160fab5385555a739b18006f7db5f34a6fef5da6b36f249711c56c4971824bd3\"",
@@ -27554,13 +27558,13 @@
       "etag": null,
       "is_private": false,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:24.213583+00:00"
+      "last_fetched": "2026-12-29T14:21:37.990216+00:00"
     },
     "ctf05/schnell_302034b509934450aa6fcff93a3fbdb6": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:25.269915+00:00"
+      "last_fetched": "2026-12-29T14:21:38.890891+00:00"
     },
     "ctf05/was-node-suite-comfyui": {
       "etag": "W/\"757e8a46989030dcaa672650d5acc8b9f24472a5636155002914a27f4caa35ba\"",
@@ -29013,7 +29017,7 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:12.027308+00:00"
+      "last_fetched": "2026-12-29T14:21:27.384892+00:00"
     },
     "ctf05/moving": {
       "etag": "W/\"546bf1d0caff1aff6a654f812e0882ce92747ba40f82fa953828437905f11f36\"",
@@ -29102,10 +29106,10 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:17:25.288451+00:00"
+      "last_fetched": "2026-12-29T14:20:54.139617+00:00"
     },
     "LOME-AI/HushBox-staging": {
-      "etag": "W/\"5e32fad7d8302e4d3d9892250b5965300c5aeb893a775d7c6662dc20bd6b522c\"",
+      "etag": "W/\"e532a623c69981c3fc4679b801341cabe70c1f369ec92a085583ee4140b4c86a\"",
       "is_private": true,
       "weeks": {
         "1790467200": {
@@ -29161,29 +29165,29 @@
           "d": 0
         },
         "1798329600": {
-          "a": 0,
-          "d": 0
+          "a": 127501,
+          "d": 29266
         }
       },
-      "last_fetched": "2026-12-27T12:28:14.740013+00:00"
+      "last_fetched": "2026-12-29T14:21:51.288463+00:00"
     },
     "ctf05/Mattress": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:17:57.582732+00:00"
+      "last_fetched": "2026-12-29T14:21:15.146076+00:00"
     },
     "ctf05/Wedding-Venue": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:13.721037+00:00"
+      "last_fetched": "2026-12-29T14:21:28.802565+00:00"
     },
     "LOME-AI/HushBox-Provision": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:17:22.413915+00:00"
+      "last_fetched": "2026-12-29T14:20:51.749680+00:00"
     },
     "LOME-AI/HushBox-Staging": {
       "etag": null,
@@ -29418,7 +29422,7 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:17:29.392157+00:00"
+      "last_fetched": "2026-12-29T14:20:57.502579+00:00"
     },
     "LOME-AI/HushBox-Backup": {
       "etag": "W/\"fff2de3812d51a6b24b35d31a6feea9fb9b10db3882e25ab1bc22c16af91b436\"",
@@ -29546,7 +29550,7 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:18:12.829646+00:00"
+      "last_fetched": "2026-12-29T14:21:28.090818+00:00"
     },
     "LOME-AI/HushBox-context": {
       "etag": "W/\"0d7b5ab79a67e7ed902ef99d063f29a3f5564e677ab98569fb7cb7ac35aaf0fe\"",
@@ -29595,13 +29599,13 @@
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:17:26.141909+00:00"
+      "last_fetched": "2026-12-29T14:20:54.802958+00:00"
     },
     "LOME-AI/checkboxed": {
       "etag": null,
       "is_private": true,
       "weeks": {},
-      "last_fetched": "2026-12-28T15:17:28.117235+00:00"
+      "last_fetched": "2026-12-29T14:20:56.465519+00:00"
     },
     "LOME-AI/checkboxed-staging": {
       "etag": "W/\"19ced5c29c6bc298788324bd747ecf7bcff038b77d2fed95169ef9cfddfa1755\"",
@@ -29623,5 +29627,5 @@
       "last_fetched": "2026-12-25T12:55:35.741101+00:00"
     }
   },
-  "last_updated": "2026-12-28T15:19:12.929748+00:00"
+  "last_updated": "2026-12-29T14:21:52.103930+00:00"
 }
